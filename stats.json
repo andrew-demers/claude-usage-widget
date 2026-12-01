@@ -1,21 +1,15 @@
 {
-  "generated_at": "2026-11-30T09:00:09.635556-06:00",
+  "generated_at": "2026-12-01T09:00:05.936210-06:00",
   "all": {
-    "sessions": 3846,
-    "messages": 21155,
-    "tokens": 8126805,
+    "sessions": 149,
+    "messages": 13819,
+    "tokens": 8334913,
     "active_days": 64,
     "current_streak": 1,
     "longest_streak": 5,
     "peak_hour": 9,
-    "favorite_model": "Synthetic",
+    "favorite_model": "Sonnet 4.6",
     "models": [
-      {
-        "id": "<synthetic>",
-        "name": "Synthetic",
-        "messages": 3719,
-        "tokens": 0
-      },
       {
         "id": "claude-sonnet-4-6",
         "name": "Sonnet 4.6",
@@ -25,20 +19,26 @@
       {
         "id": "claude-sonnet-5-5",
         "name": "sonnet-5-5",
-        "messages": 2342,
-        "tokens": 2094067
+        "messages": 2394,
+        "tokens": 2304368
       },
       {
         "id": "claude-opus-5-5",
         "name": "opus-5-5",
-        "messages": 1948,
-        "tokens": 1859258
+        "messages": 1942,
+        "tokens": 1857065
       },
       {
         "id": "claude-opus-4-8",
         "name": "Opus 4.8",
         "messages": 1250,
         "tokens": 1671930
+      },
+      {
+        "id": "<synthetic>",
+        "name": "Synthetic",
+        "messages": 17,
+        "tokens": 0
       }
     ],
     "daily": [
@@ -259,28 +259,28 @@
       },
       {
         "date": "2026-10-26",
-        "messages": 1259,
-        "tokens": 170119
+        "messages": 483,
+        "tokens": 167926
       },
       {
         "date": "2026-10-27",
-        "messages": 2821,
+        "messages": 33,
         "tokens": 15501
       },
       {
         "date": "2026-10-28",
-        "messages": 2772,
-        "tokens": 50658
+        "messages": 102,
+        "tokens": 48944
       },
       {
         "date": "2026-10-29",
-        "messages": 1606,
-        "tokens": 121171
+        "messages": 238,
+        "tokens": 83137
       },
       {
         "date": "2026-10-30",
-        "messages": 113,
-        "tokens": 44471
+        "messages": 97,
+        "tokens": 41941
       },
       {
         "date": "2026-11-02",
@@ -359,27 +359,27 @@
       },
       {
         "date": "2026-11-30",
-        "messages": 2,
-        "tokens": 0
+        "messages": 284,
+        "tokens": 252579
       }
     ],
-    "moby_dick_multiple": 30.1
+    "moby_dick_multiple": 30.9
   },
   "d30": {
-    "sessions": 71,
-    "messages": 5704,
-    "tokens": 3325461,
+    "sessions": 80,
+    "messages": 5986,
+    "tokens": 3578040,
     "active_days": 16,
     "current_streak": 1,
     "longest_streak": 4,
-    "peak_hour": 13,
+    "peak_hour": 11,
     "favorite_model": "sonnet-5-5",
     "models": [
       {
         "id": "claude-sonnet-5-5",
         "name": "sonnet-5-5",
-        "messages": 2217,
-        "tokens": 2045545
+        "messages": 2384,
+        "tokens": 2298124
       },
       {
         "id": "claude-opus-5-5",
@@ -472,33 +472,33 @@
       },
       {
         "date": "2026-11-30",
-        "messages": 2,
-        "tokens": 0
+        "messages": 284,
+        "tokens": 252579
       }
     ],
-    "moby_dick_multiple": 12.3
+    "moby_dick_multiple": 13.3
   },
   "d7": {
-    "sessions": 20,
-    "messages": 1387,
-    "tokens": 654978,
-    "active_days": 4,
+    "sessions": 17,
+    "messages": 550,
+    "tokens": 364634,
+    "active_days": 3,
     "current_streak": 1,
-    "longest_streak": 3,
-    "peak_hour": 12,
+    "longest_streak": 2,
+    "peak_hour": 11,
     "favorite_model": "sonnet-5-5",
     "models": [
       {
         "id": "claude-sonnet-5-5",
         "name": "sonnet-5-5",
-        "messages": 699,
-        "tokens": 485812
+        "messages": 308,
+        "tokens": 354308
       },
       {
         "id": "claude-opus-5-5",
         "name": "opus-5-5",
-        "messages": 164,
-        "tokens": 169166
+        "messages": 20,
+        "tokens": 10326
       },
       {
         "id": "<synthetic>",
@@ -508,11 +508,6 @@
       }
     ],
     "daily": [
-      {
-        "date": "2026-11-23",
-        "messages": 1119,
-        "tokens": 542923
-      },
       {
         "date": "2026-11-24",
         "messages": 242,
@@ -525,10 +520,10 @@
       },
       {
         "date": "2026-11-30",
-        "messages": 2,
-        "tokens": 0
+        "messages": 284,
+        "tokens": 252579
       }
     ],
-    "moby_dick_multiple": 2.4
+    "moby_dick_multiple": 1.4
   }
 }

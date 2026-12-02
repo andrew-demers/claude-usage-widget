@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-01T09:00:05.936210-06:00",
+  "generated_at": "2026-12-02T09:00:05.858844-06:00",
   "all": {
     "sessions": 149,
     "messages": 13819,
     "tokens": 8334913,
     "active_days": 64,
-    "current_streak": 1,
+    "current_streak": 0,
     "longest_streak": 5,
     "peak_hour": 9,
     "favorite_model": "Sonnet 4.6",
@@ -366,11 +366,11 @@
     "moby_dick_multiple": 30.9
   },
   "d30": {
-    "sessions": 80,
-    "messages": 5986,
+    "sessions": 79,
+    "messages": 5984,
     "tokens": 3578040,
     "active_days": 16,
-    "current_streak": 1,
+    "current_streak": 0,
     "longest_streak": 4,
     "peak_hour": 11,
     "favorite_model": "sonnet-5-5",
@@ -390,14 +390,14 @@
       {
         "id": "<synthetic>",
         "name": "Synthetic",
-        "messages": 6,
+        "messages": 5,
         "tokens": 0
       }
     ],
     "daily": [
       {
         "date": "2026-11-02",
-        "messages": 174,
+        "messages": 172,
         "tokens": 56248
       },
       {
@@ -479,40 +479,29 @@
     "moby_dick_multiple": 13.3
   },
   "d7": {
-    "sessions": 17,
-    "messages": 550,
-    "tokens": 364634,
-    "active_days": 3,
-    "current_streak": 1,
-    "longest_streak": 2,
+    "sessions": 11,
+    "messages": 308,
+    "tokens": 261825,
+    "active_days": 2,
+    "current_streak": 0,
+    "longest_streak": 1,
     "peak_hour": 11,
     "favorite_model": "sonnet-5-5",
     "models": [
       {
         "id": "claude-sonnet-5-5",
         "name": "sonnet-5-5",
-        "messages": 308,
-        "tokens": 354308
-      },
-      {
-        "id": "claude-opus-5-5",
-        "name": "opus-5-5",
-        "messages": 20,
-        "tokens": 10326
+        "messages": 181,
+        "tokens": 261825
       },
       {
         "id": "<synthetic>",
         "name": "Synthetic",
-        "messages": 2,
+        "messages": 1,
         "tokens": 0
       }
     ],
     "daily": [
-      {
-        "date": "2026-11-24",
-        "messages": 242,
-        "tokens": 102809
-      },
       {
         "date": "2026-11-25",
         "messages": 24,
@@ -524,6 +513,6 @@
         "tokens": 252579
       }
     ],
-    "moby_dick_multiple": 1.4
+    "moby_dick_multiple": 1.0
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T09:00:05.858844-06:00",
+  "generated_at": "2026-12-03T09:00:05.895489-06:00",
   "all": {
     "sessions": 149,
     "messages": 13819,
@@ -366,10 +366,10 @@
     "moby_dick_multiple": 30.9
   },
   "d30": {
-    "sessions": 79,
-    "messages": 5984,
-    "tokens": 3578040,
-    "active_days": 16,
+    "sessions": 75,
+    "messages": 5812,
+    "tokens": 3521792,
+    "active_days": 15,
     "current_streak": 0,
     "longest_streak": 4,
     "peak_hour": 11,
@@ -378,14 +378,14 @@
       {
         "id": "claude-sonnet-5-5",
         "name": "sonnet-5-5",
-        "messages": 2384,
-        "tokens": 2298124
+        "messages": 2343,
+        "tokens": 2269827
       },
       {
         "id": "claude-opus-5-5",
         "name": "opus-5-5",
-        "messages": 1146,
-        "tokens": 1279916
+        "messages": 1090,
+        "tokens": 1251965
       },
       {
         "id": "<synthetic>",
@@ -395,11 +395,6 @@
       }
     ],
     "daily": [
-      {
-        "date": "2026-11-02",
-        "messages": 172,
-        "tokens": 56248
-      },
       {
         "date": "2026-11-03",
         "messages": 40,
@@ -476,13 +471,13 @@
         "tokens": 252579
       }
     ],
-    "moby_dick_multiple": 13.3
+    "moby_dick_multiple": 13.0
   },
   "d7": {
-    "sessions": 11,
-    "messages": 308,
-    "tokens": 261825,
-    "active_days": 2,
+    "sessions": 10,
+    "messages": 284,
+    "tokens": 252579,
+    "active_days": 1,
     "current_streak": 0,
     "longest_streak": 1,
     "peak_hour": 11,
@@ -491,8 +486,8 @@
       {
         "id": "claude-sonnet-5-5",
         "name": "sonnet-5-5",
-        "messages": 181,
-        "tokens": 261825
+        "messages": 167,
+        "tokens": 252579
       },
       {
         "id": "<synthetic>",
@@ -503,16 +498,11 @@
     ],
     "daily": [
       {
-        "date": "2026-11-25",
-        "messages": 24,
-        "tokens": 9246
-      },
-      {
         "date": "2026-11-30",
         "messages": 284,
         "tokens": 252579
       }
     ],
-    "moby_dick_multiple": 1.0
+    "moby_dick_multiple": 0.9
   }
 }

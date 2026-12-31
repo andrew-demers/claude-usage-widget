@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T09:00:05.699853-06:00",
+  "generated_at": "2026-12-31T09:00:05.906455-06:00",
   "all": {
     "sessions": 137,
     "messages": 12850,
@@ -386,20 +386,20 @@
     "moby_dick_multiple": 28.7
   },
   "d30": {
-    "sessions": 14,
-    "messages": 296,
-    "tokens": 257933,
-    "active_days": 6,
+    "sessions": 5,
+    "messages": 14,
+    "tokens": 5354,
+    "active_days": 5,
     "current_streak": 0,
     "longest_streak": 1,
-    "peak_hour": 11,
+    "peak_hour": 9,
     "favorite_model": "sonnet-5-5",
     "models": [
       {
         "id": "claude-sonnet-5-5",
         "name": "sonnet-5-5",
-        "messages": 171,
-        "tokens": 257933
+        "messages": 4,
+        "tokens": 5354
       },
       {
         "id": "<synthetic>",
@@ -409,11 +409,6 @@
       }
     ],
     "daily": [
-      {
-        "date": "2026-11-30",
-        "messages": 282,
-        "tokens": 252579
-      },
       {
         "date": "2026-12-04",
         "messages": 6,
@@ -440,7 +435,7 @@
         "tokens": 0
       }
     ],
-    "moby_dick_multiple": 1.0
+    "moby_dick_multiple": 0.0
   },
   "d7": {
     "sessions": 1,
